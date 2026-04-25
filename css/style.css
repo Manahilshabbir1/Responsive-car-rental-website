@@ -1,0 +1,26 @@
+body{
+font-family:Arial,sans-serif;
+background:#f8f9fa;
+}
+
+.hero{
+min-height:80vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url('../images/hero-car.jpg') center/cover no-repeat;
+}
+
+.card{
+border:none;
+border-radius:16px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.card-img-top{
+height:220px;
+object-fit:cover;
+}
+
+.btn{
+border-radius:10px;
+}
